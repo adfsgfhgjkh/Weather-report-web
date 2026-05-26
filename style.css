@@ -1,0 +1,206 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+
+body {
+
+    font-family: 'Segoe UI', sans-serif;
+
+    background: linear-gradient(to right, #dbeafe, #bfdbfe);
+
+    min-height: 100vh;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    padding: 20px;
+}
+
+
+
+.container {
+
+    width: 850px;
+
+    background-color: white;
+
+    border-radius: 20px;
+
+    padding: 40px;
+
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    gap: 40px;
+}
+
+
+
+.left-panel {
+
+    flex: 1;
+}
+
+
+
+h1 {
+
+    font-size: 42px;
+
+    color: #2563eb;
+
+    margin-bottom: 30px;
+
+    font-weight: bold;
+}
+
+
+
+.search-box {
+
+    display: flex;
+
+    gap: 10px;
+
+    margin-bottom: 20px;
+}
+
+
+
+.search-box input {
+
+    flex: 1;
+
+    padding: 14px;
+
+    border: 2px solid #93c5fd;
+
+    border-radius: 10px;
+
+    font-size: 16px;
+
+    outline: none;
+
+    transition: 0.3s;
+}
+
+.search-box input:focus {
+
+    border-color: #2563eb;
+}
+
+
+.search-box button {
+
+    padding: 14px 18px;
+
+    border: none;
+
+    border-radius: 10px;
+
+    background-color: #2563eb;
+
+    color: white;
+
+    font-size: 16px;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+.search-box button:hover {
+
+    background-color: #1d4ed8;
+
+    transform: scale(1.05);
+}
+
+
+
+#errorMessage {
+
+    color: red;
+
+    margin-top: 10px;
+
+    font-weight: bold;
+}
+
+
+#weatherCard {
+
+    flex: 1;
+
+    background: linear-gradient(to bottom right, #60a5fa, #3b82f6);
+
+    color: white;
+
+    padding: 30px;
+
+    border-radius: 20px;
+
+    min-height: 280px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    justify-content: center;
+
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+
+
+#cityName {
+
+    font-size: 32px;
+
+    margin-bottom: 20px;
+
+    font-weight: bold;
+}
+
+
+
+#weatherCard p {
+
+    font-size: 18px;
+
+    margin-bottom: 15px;
+}
+
+
+
+@media (max-width: 768px) {
+
+    .container {
+
+        flex-direction: column;
+
+        width: 100%;
+    }
+
+    h1 {
+
+        text-align: center;
+    }
+
+    #weatherCard {
+
+        width: 100%;
+    }
+}
